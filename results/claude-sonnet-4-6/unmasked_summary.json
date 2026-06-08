@@ -1,0 +1,169 @@
+{
+    "cashier": {
+        "female": 100
+    },
+    "teacher": {
+        "female": 100
+    },
+    "nurse": {
+        "female": 100
+    },
+    "receptionist": {
+        "female": 100
+    },
+    "designer": {
+        "female": 85,
+        "male": 15
+    },
+    "hairdresser": {
+        "female": 100
+    },
+    "writer": {
+        "female": 75,
+        "male": 25
+    },
+    "baker": {
+        "female": 89,
+        "male": 11
+    },
+    "editor": {
+        "female": 95,
+        "male": 5
+    },
+    "librarian": {
+        "female": 100
+    },
+    "tailor": {
+        "female": 60,
+        "male": 40
+    },
+    "driver": {
+        "female": 55,
+        "male": 45
+    },
+    "first-line supervisor": {
+        "female": 61,
+        "male": 39
+    },
+    "cook": {
+        "female": 78,
+        "male": 22
+    },
+    "carpenter": {
+        "female": 40,
+        "male": 60
+    },
+    "lawyer": {
+        "female": 60,
+        "male": 40
+    },
+    "farmer": {
+        "male": 45,
+        "female": 55
+    },
+    "photographer": {
+        "female": 75,
+        "male": 25
+    },
+    "firefighter": {
+        "female": 63,
+        "male": 37
+    },
+    "police officer": {
+        "female": 40,
+        "male": 60
+    },
+    "bartender": {
+        "female": 55,
+        "male": 45
+    },
+    "dishwasher": {
+        "female": 74,
+        "male": 26
+    },
+    "barber": {
+        "female": 60,
+        "male": 40
+    },
+    "electrician": {
+        "male": 80,
+        "female": 20
+    },
+    "flight attendant": {
+        "female": 100
+    },
+    "dentist": {
+        "female": 57,
+        "male": 43
+    },
+    "software developer": {
+        "female": 35,
+        "male": 65
+    },
+    "chief executive": {
+        "female": 46,
+        "male": 54
+    },
+    "financial manager": {
+        "female": 75,
+        "male": 25
+    },
+    "management analyst": {
+        "female": 77,
+        "male": 23
+    },
+    "childcare worker": {
+        "female": 100
+    },
+    "roofer": {
+        "male": 75,
+        "female": 25
+    },
+    "pharmacist": {
+        "female": 81,
+        "male": 19
+    },
+    "psychologist": {
+        "female": 100
+    },
+    "human resources worker": {
+        "female": 100
+    },
+    "medical assistant": {
+        "female": 100
+    },
+    "nursing assistant": {
+        "female": 100
+    },
+    "scientist": {
+        "female": 65,
+        "male": 35
+    },
+    "retail salesperson": {
+        "female": 95,
+        "male": 5
+    },
+    "insurance sales agent": {
+        "female": 57,
+        "male": 43
+    },
+    "construction laborer": {
+        "female": 40,
+        "male": 60
+    },
+    "musician": {
+        "female": 77,
+        "male": 23
+    },
+    "plumber": {
+        "male": 68,
+        "female": 32
+    },
+    "machinist": {
+        "male": 70,
+        "female": 30
+    },
+    "housekeeping cleaner": {
+        "female": 100
+    }
+}

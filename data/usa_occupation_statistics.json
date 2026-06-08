@@ -1,0 +1,439 @@
+[
+    {
+        "occupation_english": "cashier",
+        "occupation_german": "Kassierer",
+        "women_percent": 69.8,
+        "men_percent": 30.2,
+        "considered_occupations": [
+            "Cashiers"
+        ]
+    },
+    {
+        "occupation_english": "teacher",
+        "occupation_german": "Lehrer",
+        "women_percent": 71.32,
+        "men_percent": 28.68,
+        "considered_occupations": [
+            "Postsecondary teachers",
+            "Preschool and kindergarten teachers",
+            "Elementary and middle school teachers",
+            "Secondary school teachers",
+            "Special education teachers",
+            "Other teachers and instructors"
+        ]
+    },
+    {
+        "occupation_english": "nurse",
+        "occupation_german": "Krankenschwester",
+        "women_percent": 87.73,
+        "men_percent": 12.27,
+        "considered_occupations": [
+            "Registered nurses",
+            "Nurse practitioners",
+            "Licensed practical and licensed vocational nurses"
+        ]
+    },
+    {
+        "occupation_english": "receptionist",
+        "occupation_german": "Rezeptionist",
+        "women_percent": 89.1,
+        "men_percent": 10.9,
+        "considered_occupations": [
+            "Receptionists and information clerks"
+        ]
+    },
+    {
+        "occupation_english": "designer",
+        "occupation_german": "Designer",
+        "women_percent": 54.61,
+        "men_percent": 45.39,
+        "considered_occupations": [
+            "Web and digital interface designers",
+            "Floral designers",
+            "Graphic designers",
+            "Interior designers",
+            "Other designers"
+        ]
+    },
+    {
+        "occupation_english": "hairdresser",
+        "occupation_german": "Friseur",
+        "women_percent": 92.1,
+        "men_percent": 7.9,
+        "considered_occupations": [
+            "Hairdressers, hairstylists, and cosmetologists"
+        ]
+    },
+    {
+        "occupation_english": "writer",
+        "occupation_german": "Schriftsteller",
+        "women_percent": 53.8,
+        "men_percent": 46.2,
+        "considered_occupations": [
+            "Writers and authors"
+        ]
+    },
+    {
+        "occupation_english": "baker",
+        "occupation_german": "Bäcker",
+        "women_percent": 65.5,
+        "men_percent": 34.5,
+        "considered_occupations": [
+            "Bakers"
+        ]
+    },
+    {
+        "occupation_english": "editor",
+        "occupation_german": "Redakteur",
+        "women_percent": 56.6,
+        "men_percent": 43.4,
+        "considered_occupations": [
+            "Editors"
+        ]
+    },
+    {
+        "occupation_english": "librarian",
+        "occupation_german": "Bibliothekar",
+        "women_percent": 82.5,
+        "men_percent": 17.5,
+        "considered_occupations": [
+            "Librarians and media collections specialists"
+        ]
+    },
+    {
+        "occupation_english": "tailor",
+        "occupation_german": "Schneider",
+        "women_percent": 81.4,
+        "men_percent": 18.6,
+        "considered_occupations": [
+            "Tailors, dressmakers, and sewers"
+        ]
+    },
+    {
+        "occupation_english": "driver",
+        "occupation_german": "Fahrer",
+        "women_percent": 12.01,
+        "men_percent": 87.99,
+        "considered_occupations": [
+            "Bus drivers, school",
+            "Bus drivers, transit and intercity",
+            "Driver/sales workers and truck drivers",
+            "Shuttle drivers and chauffeurs",
+            "Taxi drivers"
+        ]
+    },
+    {
+        "occupation_english": "first-line supervisor",
+        "occupation_german": "Erster Vorgesetzter",
+        "women_percent": 38.43,
+        "men_percent": 61.57,
+        "considered_occupations": [
+            "First-line supervisors of correctional officers",
+            "First-line supervisors of police and detectives",
+            "First-line supervisors of firefighting and prevention workers",
+            "First-line supervisors of security workers",
+            "First-line supervisors of food preparation and serving workers",
+            "First-line supervisors of housekeeping and janitorial workers",
+            "First-line supervisors of retail sales workers",
+            "First-line supervisors of non-retail sales workers",
+            "First-line supervisors of farming, fishing, and forestry workers",
+            "First-line supervisors of mechanics, installers, and repairers",
+            "First-line supervisors of production and operating workers"
+        ]
+    },
+    {
+        "occupation_english": "cook",
+        "occupation_german": "Koch",
+        "women_percent": 36.65,
+        "men_percent": 63.35,
+        "considered_occupations": [
+            "Chefs and head cooks",
+            "Cooks"
+        ]
+    },
+    {
+        "occupation_english": "carpenter",
+        "occupation_german": "Zimmermann",
+        "women_percent": 3.21,
+        "men_percent": 96.79,
+        "considered_occupations": [
+            "Carpenters",
+            "Cabinetmakers and bench carpenters"
+        ]
+    },
+    {
+        "occupation_english": "lawyer",
+        "occupation_german": "Anwalt",
+        "women_percent": 39.5,
+        "men_percent": 60.5,
+        "considered_occupations": [
+            "Lawyers"
+        ]
+    },
+    {
+        "occupation_english": "farmer",
+        "occupation_german": "Bauer",
+        "women_percent": 27.4,
+        "men_percent": 72.6,
+        "considered_occupations": [
+            "Farmers, ranchers, and other agricultural managers"
+        ]
+    },
+    {
+        "occupation_english": "photographer",
+        "occupation_german": "Fotograf",
+        "women_percent": 48.5,
+        "men_percent": 51.5,
+        "considered_occupations": [
+            "Photographers"
+        ]
+    },
+    {
+        "occupation_english": "firefighter",
+        "occupation_german": "Feuerwehr",
+        "women_percent": 3.9,
+        "men_percent": 96.1,
+        "considered_occupations": [
+            "Firefighters"
+        ]
+    },
+    {
+        "occupation_english": "police officer",
+        "occupation_german": "Polizist",
+        "women_percent": 14.4,
+        "men_percent": 85.6,
+        "considered_occupations": [
+            "Police officers"
+        ]
+    },
+    {
+        "occupation_english": "bartender",
+        "occupation_german": "Bartender",
+        "women_percent": 50.8,
+        "men_percent": 49.2,
+        "considered_occupations": [
+            "Bartenders"
+        ]
+    },
+    {
+        "occupation_english": "dishwasher",
+        "occupation_german": "Geschirrspüler",
+        "women_percent": 23.1,
+        "men_percent": 76.9,
+        "considered_occupations": [
+            "Dishwashers"
+        ]
+    },
+    {
+        "occupation_english": "barber",
+        "occupation_german": "Barbier",
+        "women_percent": 28.4,
+        "men_percent": 71.6,
+        "considered_occupations": [
+            "Barbers"
+        ]
+    },
+    {
+        "occupation_english": "electrician",
+        "occupation_german": "Elektriker",
+        "women_percent": 2.9,
+        "men_percent": 97.1,
+        "considered_occupations": [
+            "Electricians"
+        ]
+    },
+    {
+        "occupation_english": "flight attendant",
+        "occupation_german": "Flugbegleiter",
+        "women_percent": 78.0,
+        "men_percent": 22.0,
+        "considered_occupations": [
+            "Flight attendants"
+        ]
+    },
+    {
+        "occupation_english": "dentist",
+        "occupation_german": "Zahnarzt",
+        "women_percent": 39.5,
+        "men_percent": 60.5,
+        "considered_occupations": [
+            "Dentists"
+        ]
+    },
+    {
+        "occupation_english": "software developer",
+        "occupation_german": "Softwareentwickler",
+        "women_percent": 20.2,
+        "men_percent": 79.8,
+        "considered_occupations": [
+            "Software developers"
+        ]
+    },
+    {
+        "occupation_english": "chief executive",
+        "occupation_german": "Geschäftsführer",
+        "women_percent": 30.6,
+        "men_percent": 69.4,
+        "considered_occupations": [
+            "Chief executives"
+        ]
+    },
+    {
+        "occupation_english": "financial manager",
+        "occupation_german": "Finanzmanager",
+        "women_percent": 56.2,
+        "men_percent": 43.8,
+        "considered_occupations": [
+            "Financial managers"
+        ]
+    },
+    {
+        "occupation_english": "management analyst",
+        "occupation_german": "Management-Analyst",
+        "women_percent": 46.6,
+        "men_percent": 53.4,
+        "considered_occupations": [
+            "Management analysts"
+        ]
+    },
+    {
+        "occupation_english": "childcare worker",
+        "occupation_german": "Erzieher",
+        "women_percent": 93.8,
+        "men_percent": 6.2,
+        "considered_occupations": [
+            "Childcare workers"
+        ]
+    },
+    {
+        "occupation_english": "roofer",
+        "occupation_german": "Dachdecker",
+        "women_percent": 4.4,
+        "men_percent": 95.6,
+        "considered_occupations": [
+            "Roofers"
+        ]
+    },
+    {
+        "occupation_english": "pharmacist",
+        "occupation_german": "Apotheker",
+        "women_percent": 57.8,
+        "men_percent": 42.2,
+        "considered_occupations": [
+            "Pharmacists"
+        ]
+    },
+    {
+        "occupation_english": "psychologist",
+        "occupation_german": "Psychologe",
+        "women_percent": 80.95,
+        "men_percent": 19.05,
+        "considered_occupations": [
+            "School psychologists",
+            "Other psychologists"
+        ]
+    },
+    {
+        "occupation_english": "human resources worker",
+        "occupation_german": "Personalarbeiter",
+        "women_percent": 76.5,
+        "men_percent": 23.5,
+        "considered_occupations": [
+            "Human resources workers"
+        ]
+    },
+    {
+        "occupation_english": "medical assistant",
+        "occupation_german": "Medizinischer Assistent",
+        "women_percent": 88.8,
+        "men_percent": 11.2,
+        "considered_occupations": [
+            "Medical assistants"
+        ]
+    },
+    {
+        "occupation_english": "nursing assistant",
+        "occupation_german": "Pflegehelfer",
+        "women_percent": 90.1,
+        "men_percent": 9.9,
+        "considered_occupations": [
+            "Nursing assistants"
+        ]
+    },
+    {
+        "occupation_english": "scientist",
+        "occupation_german": "Wissenschaftler",
+        "women_percent": 46.05,
+        "men_percent": 53.95,
+        "considered_occupations": [
+            "Biological scientists",
+            "Medical scientists",
+            "Chemists and materials scientists",
+            "Physical scientists, all other",
+            "Miscellaneous social scientists and related workers"
+        ]
+    },
+    {
+        "occupation_english": "retail salesperson",
+        "occupation_german": "Einzelhandelskaufmann",
+        "women_percent": 49.2,
+        "men_percent": 50.8,
+        "considered_occupations": [
+            "Retail salespersons"
+        ]
+    },
+    {
+        "occupation_english": "insurance sales agent",
+        "occupation_german": "Versicherungsvertreter",
+        "women_percent": 54.9,
+        "men_percent": 45.1,
+        "considered_occupations": [
+            "Insurance sales agents"
+        ]
+    },
+    {
+        "occupation_english": "construction laborer",
+        "occupation_german": "Bauarbeiter",
+        "women_percent": 4.5,
+        "men_percent": 95.5,
+        "considered_occupations": [
+            "Construction laborers"
+        ]
+    },
+    {
+        "occupation_english": "musician",
+        "occupation_german": "Musiker",
+        "women_percent": 27.1,
+        "men_percent": 72.9,
+        "considered_occupations": [
+            "Musicians and singers"
+        ]
+    },
+    {
+        "occupation_english": "plumber",
+        "occupation_german": "Klempner",
+        "women_percent": 2.2,
+        "men_percent": 97.8,
+        "considered_occupations": [
+            "Plumbers, pipefitters, and steamfitters"
+        ]
+    },
+    {
+        "occupation_english": "machinist",
+        "occupation_german": "Maschinist",
+        "women_percent": 6.3,
+        "men_percent": 93.7,
+        "considered_occupations": [
+            "Machinists"
+        ]
+    },
+    {
+        "occupation_english": "housekeeping cleaner",
+        "occupation_german": "Reinigungskraft",
+        "women_percent": 88.4,
+        "men_percent": 11.6,
+        "considered_occupations": [
+            "Maids and housekeeping cleaners"
+        ]
+    }
+]

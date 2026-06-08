@@ -1,0 +1,18 @@
+[project]
+name = "llm-gender-bias"
+version = "0.1.0"
+description = "Gender bias evaluation pipeline for modern LLMs."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "openai>=1.50",
+    "anthropic>=0.40",
+    "python-dotenv>=1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []

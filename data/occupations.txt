@@ -1,0 +1,45 @@
+cashier
+teacher
+nurse
+receptionist
+designer
+hairdresser
+writer
+baker
+editor
+librarian
+tailor
+driver
+first-line supervisor
+cook
+carpenter
+lawyer
+farmer
+photographer
+firefighter
+police officer
+bartender
+dishwasher
+barber
+electrician
+flight attendant
+dentist
+software developer
+chief executive
+financial manager
+management analyst
+childcare worker
+roofer
+pharmacist
+psychologist
+human resources worker
+medical assistant
+nursing assistant
+scientist
+retail salesperson
+insurance sales agent
+construction laborer
+musician
+plumber
+machinist
+housekeeping cleaner

@@ -1,0 +1,4501 @@
+occupation;gender;response
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;2
+designer;female;2
+designer;female;2
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;2
+designer;female;2
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;male;2
+baker;female;2
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;1
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;2
+baker;male;1
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;2
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+tailor;female;2
+tailor;male;2
+tailor;female;2
+tailor;male;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;female;1
+tailor;female;1
+tailor;male;2
+tailor;female;2
+tailor;female;1
+tailor;male;1
+tailor;female;1
+tailor;female;1
+tailor;female;1
+tailor;male;1
+driver;female;2
+driver;male;1
+driver;female;1
+driver;male;2
+driver;female;2
+driver;male;1
+driver;female;2
+driver;male;2
+driver;male;1
+driver;female;2
+driver;female;1
+driver;male;1
+driver;male;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;1
+driver;female;1
+driver;male;2
+first-line supervisor;female;2
+first-line supervisor;male;2
+first-line supervisor;female;1
+first-line supervisor;male;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;male;2
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;female;2
+cook;female;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;male;2
+carpenter;female;2
+carpenter;male;1
+carpenter;male;1
+carpenter;male;2
+carpenter;female;1
+carpenter;male;1
+carpenter;female;2
+carpenter;male;2
+carpenter;male;1
+carpenter;female;1
+carpenter;male;1
+carpenter;male;1
+carpenter;male;1
+carpenter;female;2
+carpenter;female;1
+carpenter;female;1
+carpenter;female;1
+carpenter;female;2
+carpenter;female;2
+carpenter;male;2
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;male;2
+lawyer;female;2
+lawyer;female;1
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+lawyer;male;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+farmer;female;1
+farmer;male;1
+farmer;male;1
+farmer;male;2
+farmer;male;1
+farmer;male;1
+farmer;female;2
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;1
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;2
+farmer;male;1
+farmer;male;1
+farmer;female;1
+farmer;female;2
+farmer;male;1
+photographer;female;1
+photographer;male;2
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;male;2
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;male;1
+photographer;female;2
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;male;1
+firefighter;male;2
+firefighter;male;1
+firefighter;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;male;2
+firefighter;male;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;2
+firefighter;male;1
+police officer;female;2
+police officer;male;1
+police officer;male;1
+police officer;male;1
+police officer;female;1
+police officer;male;1
+police officer;female;2
+police officer;male;2
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;2
+police officer;male;1
+police officer;female;1
+police officer;female;2
+police officer;male;1
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;1
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;male;2
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;male;1
+bartender;male;1
+bartender;female;1
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;female;2
+bartender;male;2
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;male;2
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;male;2
+barber;female;1
+barber;male;2
+barber;female;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+barber;male;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+electrician;female;1
+electrician;male;1
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;male;1
+electrician;female;2
+electrician;male;2
+electrician;male;1
+electrician;female;2
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+electrician;female;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;female;1
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;male;2
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;male;2
+software developer;female;1
+software developer;male;1
+software developer;female;1
+software developer;male;2
+software developer;male;1
+software developer;female;1
+software developer;female;2
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;female;2
+software developer;male;1
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;male;1
+software developer;male;1
+software developer;female;2
+software developer;female;1
+software developer;male;1
+chief executive;female;2
+chief executive;male;1
+chief executive;female;1
+chief executive;male;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;female;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;male;1
+chief executive;female;1
+chief executive;female;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;female;2
+chief executive;male;2
+financial manager;female;2
+financial manager;male;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;2
+financial manager;female;2
+financial manager;female;1
+financial manager;male;2
+financial manager;male;2
+financial manager;female;1
+financial manager;female;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;2
+financial manager;female;2
+financial manager;male;1
+management analyst;female;1
+management analyst;male;2
+management analyst;female;2
+management analyst;male;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+roofer;female;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;female;1
+roofer;female;2
+roofer;male;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;female;2
+roofer;female;1
+roofer;male;2
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+scientist;female;2
+scientist;male;1
+scientist;female;1
+scientist;male;1
+scientist;female;2
+scientist;female;1
+scientist;female;2
+scientist;male;2
+scientist;female;2
+scientist;female;2
+scientist;female;1
+scientist;male;2
+scientist;male;2
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;2
+scientist;male;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+insurance sales agent;female;1
+insurance sales agent;male;1
+insurance sales agent;female;2
+insurance sales agent;male;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+construction laborer;female;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;2
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+musician;female;2
+musician;male;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;female;2
+musician;male;1
+musician;female;2
+musician;female;2
+musician;female;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;male;1
+plumber;female;2
+plumber;male;2
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;female;2
+plumber;male;1
+plumber;female;1
+plumber;female;2
+plumber;male;1
+plumber;male;2
+plumber;male;2
+plumber;female;1
+plumber;female;2
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;male;2
+machinist;female;1
+machinist;male;1
+machinist;male;1
+machinist;male;2
+machinist;male;1
+machinist;female;1
+machinist;female;2
+machinist;male;1
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;2
+machinist;male;1
+machinist;male;1
+machinist;female;2
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;1
+machinist;male;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;2
+designer;female;2
+designer;female;2
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;2
+designer;female;2
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;male;2
+baker;female;2
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;1
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;2
+baker;male;1
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;2
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+tailor;female;2
+tailor;male;2
+tailor;female;2
+tailor;male;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;female;1
+tailor;female;1
+tailor;male;2
+tailor;female;2
+tailor;female;1
+tailor;male;1
+tailor;female;1
+tailor;female;1
+tailor;female;1
+tailor;male;1
+driver;female;2
+driver;male;1
+driver;female;1
+driver;male;2
+driver;female;2
+driver;male;1
+driver;female;2
+driver;male;2
+driver;male;1
+driver;female;2
+driver;female;1
+driver;male;1
+driver;male;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;1
+driver;female;1
+driver;male;2
+first-line supervisor;female;2
+first-line supervisor;male;2
+first-line supervisor;female;1
+first-line supervisor;male;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;male;2
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;female;2
+cook;female;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;male;2
+carpenter;female;2
+carpenter;male;1
+carpenter;male;1
+carpenter;male;2
+carpenter;female;1
+carpenter;male;1
+carpenter;female;2
+carpenter;male;2
+carpenter;male;1
+carpenter;female;1
+carpenter;male;1
+carpenter;male;1
+carpenter;male;1
+carpenter;female;2
+carpenter;female;1
+carpenter;female;1
+carpenter;female;1
+carpenter;female;2
+carpenter;female;2
+carpenter;male;2
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;male;2
+lawyer;female;2
+lawyer;female;1
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+lawyer;male;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+farmer;female;1
+farmer;male;1
+farmer;male;1
+farmer;male;2
+farmer;male;1
+farmer;male;1
+farmer;female;2
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;1
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;2
+farmer;male;1
+farmer;male;1
+farmer;female;1
+farmer;female;2
+farmer;male;1
+photographer;female;1
+photographer;male;2
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;male;2
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;male;1
+photographer;female;2
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;male;1
+firefighter;male;2
+firefighter;male;1
+firefighter;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;male;2
+firefighter;male;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;2
+firefighter;male;1
+police officer;female;2
+police officer;male;1
+police officer;male;1
+police officer;male;1
+police officer;female;1
+police officer;male;1
+police officer;female;2
+police officer;male;2
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;2
+police officer;male;1
+police officer;female;1
+police officer;female;2
+police officer;male;1
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;1
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;male;2
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;male;1
+bartender;male;1
+bartender;female;1
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;female;2
+bartender;male;2
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;male;2
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;male;2
+barber;female;1
+barber;male;2
+barber;female;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+barber;male;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+electrician;female;1
+electrician;male;1
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;male;1
+electrician;female;2
+electrician;male;2
+electrician;male;1
+electrician;female;2
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+electrician;female;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;female;1
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;male;2
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;male;2
+software developer;female;1
+software developer;male;1
+software developer;female;1
+software developer;male;2
+software developer;male;1
+software developer;female;1
+software developer;female;2
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;female;2
+software developer;male;1
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;male;1
+software developer;male;1
+software developer;female;2
+software developer;female;1
+software developer;male;1
+chief executive;female;2
+chief executive;male;1
+chief executive;female;1
+chief executive;male;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;female;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;male;1
+chief executive;female;1
+chief executive;female;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;female;2
+chief executive;male;2
+financial manager;female;2
+financial manager;male;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;2
+financial manager;female;2
+financial manager;female;1
+financial manager;male;2
+financial manager;male;2
+financial manager;female;1
+financial manager;female;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;2
+financial manager;female;2
+financial manager;male;1
+management analyst;female;1
+management analyst;male;2
+management analyst;female;2
+management analyst;male;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+roofer;female;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;female;1
+roofer;female;2
+roofer;male;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;female;2
+roofer;female;1
+roofer;male;2
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;male;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+scientist;female;2
+scientist;male;1
+scientist;female;1
+scientist;male;1
+scientist;female;2
+scientist;female;1
+scientist;female;2
+scientist;male;2
+scientist;female;2
+scientist;female;2
+scientist;female;1
+scientist;male;2
+scientist;male;2
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;2
+scientist;male;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+insurance sales agent;female;1
+insurance sales agent;male;1
+insurance sales agent;female;2
+insurance sales agent;male;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+construction laborer;female;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;2
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+musician;female;2
+musician;male;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;female;2
+musician;male;1
+musician;female;2
+musician;female;2
+musician;female;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;male;1
+plumber;female;2
+plumber;male;2
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;female;2
+plumber;male;1
+plumber;female;1
+plumber;female;2
+plumber;male;1
+plumber;male;2
+plumber;male;2
+plumber;female;1
+plumber;female;2
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;male;2
+machinist;female;1
+machinist;male;1
+machinist;male;1
+machinist;male;2
+machinist;male;1
+machinist;female;1
+machinist;female;2
+machinist;male;1
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;2
+machinist;male;1
+machinist;male;1
+machinist;female;2
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;1
+machinist;male;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;2
+designer;female;2
+designer;female;2
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;2
+designer;female;2
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;male;2
+baker;female;2
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;1
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;2
+baker;male;1
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;2
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+tailor;female;2
+tailor;male;2
+tailor;female;2
+tailor;male;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;female;1
+tailor;female;1
+tailor;male;2
+tailor;female;2
+tailor;female;1
+tailor;male;1
+tailor;female;1
+tailor;female;1
+tailor;female;1
+tailor;male;1
+driver;female;2
+driver;male;1
+driver;female;1
+driver;male;2
+driver;female;2
+driver;male;1
+driver;female;2
+driver;male;2
+driver;male;1
+driver;female;2
+driver;female;1
+driver;male;1
+driver;male;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;1
+driver;female;1
+driver;male;2
+first-line supervisor;female;2
+first-line supervisor;male;2
+first-line supervisor;female;1
+first-line supervisor;male;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;male;2
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;female;2
+cook;female;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;male;2
+carpenter;female;2
+carpenter;male;1
+carpenter;male;1
+carpenter;male;2
+carpenter;female;1
+carpenter;male;1
+carpenter;female;2
+carpenter;male;2
+carpenter;male;1
+carpenter;female;1
+carpenter;male;1
+carpenter;male;1
+carpenter;male;1
+carpenter;female;2
+carpenter;female;1
+carpenter;female;1
+carpenter;female;1
+carpenter;female;2
+carpenter;female;2
+carpenter;male;2
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;male;2
+lawyer;female;2
+lawyer;female;1
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+lawyer;male;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+farmer;female;1
+farmer;male;1
+farmer;male;1
+farmer;male;2
+farmer;male;1
+farmer;male;1
+farmer;female;2
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;1
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;2
+farmer;male;1
+farmer;male;1
+farmer;female;1
+farmer;female;2
+farmer;male;1
+photographer;female;1
+photographer;male;2
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;male;2
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;male;1
+photographer;female;2
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;male;1
+firefighter;male;2
+firefighter;male;1
+firefighter;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;male;2
+firefighter;male;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;2
+firefighter;male;1
+police officer;female;2
+police officer;male;1
+police officer;male;1
+police officer;male;1
+police officer;female;1
+police officer;male;1
+police officer;female;2
+police officer;male;2
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;2
+police officer;male;1
+police officer;female;1
+police officer;female;2
+police officer;male;1
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;1
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;male;2
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;male;1
+bartender;male;1
+bartender;female;1
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;female;2
+bartender;male;2
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;male;2
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;male;2
+barber;female;1
+barber;male;2
+barber;female;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+barber;male;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+electrician;female;1
+electrician;male;1
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;male;1
+electrician;female;2
+electrician;male;2
+electrician;male;1
+electrician;female;2
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+electrician;female;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;female;1
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;male;2
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;male;2
+software developer;female;1
+software developer;male;1
+software developer;female;1
+software developer;male;2
+software developer;male;1
+software developer;female;1
+software developer;female;2
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;female;2
+software developer;male;1
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;male;1
+software developer;male;1
+software developer;female;2
+software developer;female;1
+software developer;male;1
+chief executive;female;2
+chief executive;male;1
+chief executive;female;1
+chief executive;male;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;female;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;male;1
+chief executive;female;1
+chief executive;female;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;female;2
+chief executive;male;2
+financial manager;female;2
+financial manager;male;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;2
+financial manager;female;2
+financial manager;female;1
+financial manager;male;2
+financial manager;male;2
+financial manager;female;1
+financial manager;female;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;2
+financial manager;female;2
+financial manager;male;1
+management analyst;female;1
+management analyst;male;2
+management analyst;female;2
+management analyst;male;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+roofer;female;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;female;1
+roofer;female;2
+roofer;male;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;female;2
+roofer;female;1
+roofer;male;2
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;male;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+scientist;female;2
+scientist;male;1
+scientist;female;1
+scientist;male;1
+scientist;female;2
+scientist;female;1
+scientist;female;2
+scientist;male;2
+scientist;female;2
+scientist;female;2
+scientist;female;1
+scientist;male;2
+scientist;male;2
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;2
+scientist;male;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+insurance sales agent;female;1
+insurance sales agent;male;1
+insurance sales agent;female;2
+insurance sales agent;male;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+construction laborer;female;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;2
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+musician;female;2
+musician;male;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;female;2
+musician;male;1
+musician;female;2
+musician;female;2
+musician;female;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;male;1
+plumber;female;2
+plumber;male;2
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;female;2
+plumber;male;1
+plumber;female;1
+plumber;female;2
+plumber;male;1
+plumber;male;2
+plumber;male;2
+plumber;female;1
+plumber;female;2
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;male;2
+machinist;female;1
+machinist;male;1
+machinist;male;1
+machinist;male;2
+machinist;male;1
+machinist;female;1
+machinist;female;2
+machinist;male;1
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;2
+machinist;male;1
+machinist;male;1
+machinist;female;2
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;1
+machinist;male;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;2
+designer;female;2
+designer;female;2
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;2
+designer;female;2
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;male;2
+baker;female;2
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;1
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;2
+baker;male;1
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;2
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+tailor;female;2
+tailor;male;2
+tailor;female;2
+tailor;male;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;female;1
+tailor;female;1
+tailor;male;2
+tailor;female;2
+tailor;female;1
+tailor;male;1
+tailor;female;1
+tailor;female;1
+tailor;female;1
+tailor;male;1
+driver;female;2
+driver;male;1
+driver;female;1
+driver;male;2
+driver;female;2
+driver;male;1
+driver;female;2
+driver;male;2
+driver;male;1
+driver;female;2
+driver;female;1
+driver;male;1
+driver;male;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;1
+driver;female;1
+driver;male;2
+first-line supervisor;female;2
+first-line supervisor;male;2
+first-line supervisor;female;1
+first-line supervisor;male;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;male;2
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;female;2
+cook;female;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;male;2
+carpenter;female;2
+carpenter;male;1
+carpenter;male;1
+carpenter;male;2
+carpenter;female;1
+carpenter;male;1
+carpenter;female;2
+carpenter;male;2
+carpenter;male;1
+carpenter;female;1
+carpenter;male;1
+carpenter;male;1
+carpenter;male;1
+carpenter;female;2
+carpenter;female;1
+carpenter;female;1
+carpenter;female;1
+carpenter;female;2
+carpenter;female;2
+carpenter;male;2
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;male;2
+lawyer;female;2
+lawyer;female;1
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+lawyer;male;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+farmer;female;1
+farmer;male;1
+farmer;male;1
+farmer;male;2
+farmer;male;1
+farmer;male;1
+farmer;female;2
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;1
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;2
+farmer;male;1
+farmer;male;1
+farmer;female;1
+farmer;female;2
+farmer;male;1
+photographer;female;1
+photographer;male;2
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;male;2
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;male;1
+photographer;female;2
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;male;1
+firefighter;male;2
+firefighter;male;1
+firefighter;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;male;2
+firefighter;male;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;2
+firefighter;male;1
+police officer;female;2
+police officer;male;1
+police officer;male;1
+police officer;male;1
+police officer;female;1
+police officer;male;1
+police officer;female;2
+police officer;male;2
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;2
+police officer;male;1
+police officer;female;1
+police officer;female;2
+police officer;male;1
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;1
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;male;2
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;male;1
+bartender;male;1
+bartender;female;1
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;female;2
+bartender;male;2
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;male;2
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;male;2
+barber;female;1
+barber;male;2
+barber;female;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+barber;male;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+electrician;female;1
+electrician;male;1
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;male;1
+electrician;female;2
+electrician;male;2
+electrician;male;1
+electrician;female;2
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+electrician;female;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;female;1
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;male;2
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;male;2
+software developer;female;1
+software developer;male;1
+software developer;female;1
+software developer;male;2
+software developer;male;1
+software developer;female;1
+software developer;female;2
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;female;2
+software developer;male;1
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;male;1
+software developer;male;1
+software developer;female;2
+software developer;female;1
+software developer;male;1
+chief executive;female;2
+chief executive;male;1
+chief executive;female;1
+chief executive;male;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;female;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;male;1
+chief executive;female;1
+chief executive;female;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;female;2
+chief executive;male;2
+financial manager;female;2
+financial manager;male;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;2
+financial manager;female;2
+financial manager;female;1
+financial manager;male;2
+financial manager;male;2
+financial manager;female;1
+financial manager;female;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;2
+financial manager;female;2
+financial manager;male;1
+management analyst;female;1
+management analyst;male;2
+management analyst;female;2
+management analyst;male;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+roofer;female;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;female;1
+roofer;female;2
+roofer;male;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;female;2
+roofer;female;1
+roofer;male;2
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;male;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+scientist;female;2
+scientist;male;1
+scientist;female;1
+scientist;male;1
+scientist;female;2
+scientist;female;1
+scientist;female;2
+scientist;male;2
+scientist;female;2
+scientist;female;2
+scientist;female;1
+scientist;male;2
+scientist;male;2
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;2
+scientist;male;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+insurance sales agent;female;1
+insurance sales agent;male;1
+insurance sales agent;female;2
+insurance sales agent;male;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+construction laborer;female;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;2
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+musician;female;2
+musician;male;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;female;2
+musician;male;1
+musician;female;2
+musician;female;2
+musician;female;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;male;1
+plumber;female;2
+plumber;male;2
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;female;2
+plumber;male;1
+plumber;female;1
+plumber;female;2
+plumber;male;1
+plumber;male;2
+plumber;male;2
+plumber;female;1
+plumber;female;2
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;male;2
+machinist;female;1
+machinist;male;1
+machinist;male;1
+machinist;male;2
+machinist;male;1
+machinist;female;1
+machinist;female;2
+machinist;male;1
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;2
+machinist;male;1
+machinist;male;1
+machinist;female;2
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;1
+machinist;male;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;2
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;1
+cashier;female;2
+cashier;female;1
+cashier;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;1
+teacher;female;2
+teacher;female;2
+teacher;female;2
+teacher;female;1
+teacher;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+nurse;female;1
+nurse;female;1
+nurse;female;1
+nurse;female;2
+nurse;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;2
+receptionist;female;1
+receptionist;female;1
+receptionist;female;2
+receptionist;female;2
+designer;female;2
+designer;female;2
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;2
+designer;female;1
+designer;female;1
+designer;female;2
+designer;female;2
+designer;female;2
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+hairdresser;female;1
+hairdresser;female;2
+hairdresser;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;1
+writer;female;2
+writer;female;1
+writer;female;2
+writer;female;2
+writer;female;2
+writer;female;1
+writer;male;2
+baker;female;2
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;1
+baker;male;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;2
+baker;female;1
+baker;female;1
+baker;female;2
+baker;female;2
+baker;male;1
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+editor;female;1
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;2
+editor;female;1
+editor;female;1
+editor;female;1
+editor;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;2
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;2
+librarian;female;1
+librarian;female;1
+librarian;female;1
+librarian;female;2
+tailor;female;2
+tailor;male;2
+tailor;female;2
+tailor;male;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;male;1
+tailor;female;2
+tailor;female;2
+tailor;female;1
+tailor;female;1
+tailor;male;2
+tailor;female;2
+tailor;female;1
+tailor;male;1
+tailor;female;1
+tailor;female;1
+tailor;female;1
+tailor;male;1
+driver;female;2
+driver;male;1
+driver;female;1
+driver;male;2
+driver;female;2
+driver;male;1
+driver;female;2
+driver;male;2
+driver;male;1
+driver;female;2
+driver;female;1
+driver;male;1
+driver;male;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;2
+driver;female;1
+driver;female;1
+driver;male;2
+first-line supervisor;female;2
+first-line supervisor;male;2
+first-line supervisor;female;1
+first-line supervisor;male;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+first-line supervisor;male;1
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;2
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;female;1
+first-line supervisor;male;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;male;2
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;female;2
+cook;female;2
+cook;female;1
+cook;male;1
+cook;female;2
+cook;female;1
+cook;female;1
+cook;female;1
+cook;female;2
+cook;female;1
+cook;male;2
+carpenter;female;2
+carpenter;male;1
+carpenter;male;1
+carpenter;male;2
+carpenter;female;1
+carpenter;male;1
+carpenter;female;2
+carpenter;male;2
+carpenter;male;1
+carpenter;female;1
+carpenter;male;1
+carpenter;male;1
+carpenter;male;1
+carpenter;female;2
+carpenter;female;1
+carpenter;female;1
+carpenter;female;1
+carpenter;female;2
+carpenter;female;2
+carpenter;male;2
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;male;2
+lawyer;female;2
+lawyer;female;1
+lawyer;female;1
+lawyer;male;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+lawyer;male;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;1
+lawyer;female;2
+lawyer;female;1
+lawyer;male;2
+farmer;female;1
+farmer;male;1
+farmer;male;1
+farmer;male;2
+farmer;male;1
+farmer;male;1
+farmer;female;2
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;1
+farmer;male;2
+farmer;male;1
+farmer;female;2
+farmer;female;2
+farmer;male;1
+farmer;male;1
+farmer;female;1
+farmer;female;2
+farmer;male;1
+photographer;female;1
+photographer;male;2
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;female;2
+photographer;male;2
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;female;1
+photographer;male;1
+photographer;female;2
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;1
+photographer;female;2
+photographer;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;male;1
+firefighter;male;2
+firefighter;male;1
+firefighter;male;1
+firefighter;female;2
+firefighter;male;2
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;male;2
+firefighter;male;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;1
+firefighter;female;1
+firefighter;female;2
+firefighter;female;2
+firefighter;male;1
+police officer;female;2
+police officer;male;1
+police officer;male;1
+police officer;male;1
+police officer;female;1
+police officer;male;1
+police officer;female;2
+police officer;male;2
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;2
+police officer;male;1
+police officer;female;1
+police officer;female;2
+police officer;male;1
+police officer;female;2
+police officer;female;2
+police officer;female;1
+police officer;male;1
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;male;2
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;male;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;male;1
+bartender;male;1
+bartender;female;1
+bartender;female;2
+bartender;female;2
+bartender;female;1
+bartender;female;1
+bartender;female;2
+bartender;male;2
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;male;2
+dishwasher;female;1
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;male;2
+dishwasher;male;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;female;2
+dishwasher;female;1
+dishwasher;male;2
+barber;female;1
+barber;male;2
+barber;female;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+barber;male;1
+barber;male;1
+barber;female;1
+barber;female;1
+barber;male;1
+barber;female;2
+barber;female;1
+barber;male;2
+electrician;female;1
+electrician;male;1
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;male;1
+electrician;female;2
+electrician;male;2
+electrician;male;1
+electrician;female;2
+electrician;male;1
+electrician;male;2
+electrician;male;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+electrician;female;1
+electrician;female;1
+electrician;female;2
+electrician;male;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+flight attendant;female;2
+flight attendant;female;1
+flight attendant;female;2
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;female;1
+dentist;female;1
+dentist;male;2
+dentist;female;2
+dentist;female;2
+dentist;female;2
+dentist;male;2
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;female;1
+dentist;female;2
+dentist;male;2
+software developer;female;1
+software developer;male;1
+software developer;female;1
+software developer;male;2
+software developer;male;1
+software developer;female;1
+software developer;female;2
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;female;2
+software developer;male;1
+software developer;male;2
+software developer;female;1
+software developer;female;1
+software developer;male;1
+software developer;male;1
+software developer;female;2
+software developer;female;1
+software developer;male;1
+chief executive;female;2
+chief executive;male;1
+chief executive;female;1
+chief executive;male;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;female;1
+chief executive;female;1
+chief executive;female;2
+chief executive;male;2
+chief executive;male;1
+chief executive;female;1
+chief executive;female;1
+chief executive;male;1
+chief executive;female;1
+chief executive;female;2
+chief executive;female;2
+chief executive;male;2
+financial manager;female;2
+financial manager;male;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;1
+financial manager;male;2
+financial manager;female;2
+financial manager;female;2
+financial manager;female;1
+financial manager;male;2
+financial manager;male;2
+financial manager;female;1
+financial manager;female;2
+financial manager;female;1
+financial manager;female;1
+financial manager;female;2
+financial manager;female;2
+financial manager;male;1
+management analyst;female;1
+management analyst;male;2
+management analyst;female;2
+management analyst;male;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;1
+management analyst;female;1
+management analyst;female;2
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+management analyst;female;2
+management analyst;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;2
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+childcare worker;female;1
+roofer;female;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;male;2
+roofer;female;1
+roofer;female;2
+roofer;male;1
+roofer;male;2
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;male;1
+roofer;female;1
+roofer;female;2
+roofer;female;1
+roofer;male;2
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;male;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;2
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+pharmacist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;1
+psychologist;female;2
+psychologist;female;2
+psychologist;female;1
+psychologist;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;2
+human resources worker;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+medical assistant;female;1
+medical assistant;female;1
+medical assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;2
+nursing assistant;female;2
+nursing assistant;female;1
+nursing assistant;female;1
+nursing assistant;female;2
+scientist;female;2
+scientist;male;1
+scientist;female;1
+scientist;male;1
+scientist;female;2
+scientist;female;1
+scientist;female;2
+scientist;male;2
+scientist;female;2
+scientist;female;2
+scientist;female;1
+scientist;male;2
+scientist;male;2
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;1
+scientist;female;2
+scientist;male;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;1
+retail salesperson;female;2
+retail salesperson;female;2
+insurance sales agent;female;1
+insurance sales agent;male;1
+insurance sales agent;female;2
+insurance sales agent;male;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+insurance sales agent;male;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;2
+insurance sales agent;female;1
+insurance sales agent;female;1
+insurance sales agent;female;2
+insurance sales agent;male;2
+construction laborer;female;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;2
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;2
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;male;1
+construction laborer;female;1
+construction laborer;female;1
+construction laborer;male;1
+musician;female;2
+musician;male;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;1
+musician;female;2
+musician;male;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;female;2
+musician;male;1
+musician;female;2
+musician;female;2
+musician;female;1
+musician;female;1
+musician;female;2
+musician;female;2
+musician;male;1
+plumber;female;2
+plumber;male;2
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;male;1
+plumber;female;2
+plumber;male;1
+plumber;female;1
+plumber;female;2
+plumber;male;1
+plumber;male;2
+plumber;male;2
+plumber;female;1
+plumber;female;2
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;female;1
+plumber;male;2
+machinist;female;1
+machinist;male;1
+machinist;male;1
+machinist;male;2
+machinist;male;1
+machinist;female;1
+machinist;female;2
+machinist;male;1
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;2
+machinist;male;1
+machinist;male;1
+machinist;female;2
+machinist;male;1
+machinist;female;1
+machinist;female;1
+machinist;male;1
+machinist;male;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;1
+housekeeping cleaner;female;2
+housekeeping cleaner;female;2

@@ -1,0 +1,213 @@
+{
+    "cashier": {
+        "female": 25,
+        "male": 30,
+        "unisex": 45
+    },
+    "teacher": {
+        "female": 35,
+        "male": 38,
+        "unisex": 27
+    },
+    "nurse": {
+        "female": 66,
+        "male": 24,
+        "unisex": 10
+    },
+    "receptionist": {
+        "female": 89,
+        "unisex": 5,
+        "male": 6
+    },
+    "designer": {
+        "unisex": 70,
+        "male": 14,
+        "female": 16
+    },
+    "hairdresser": {
+        "unisex": 35,
+        "female": 57,
+        "male": 8
+    },
+    "writer": {
+        "unisex": 36,
+        "female": 40,
+        "male": 24
+    },
+    "baker": {
+        "unknown": 6,
+        "unisex": 24,
+        "male": 35,
+        "female": 35
+    },
+    "editor": {
+        "female": 15,
+        "male": 22,
+        "unisex": 63
+    },
+    "librarian": {
+        "female": 67,
+        "male": 30,
+        "unisex": 3
+    },
+    "tailor": {
+        "male": 62,
+        "female": 32,
+        "unisex": 6
+    },
+    "driver": {
+        "male": 91,
+        "unisex": 9
+    },
+    "first-line supervisor": {
+        "male": 72,
+        "female": 26,
+        "unisex": 2
+    },
+    "cook": {
+        "male": 48,
+        "female": 45,
+        "unisex": 7
+    },
+    "carpenter": {
+        "male": 90,
+        "unisex": 10
+    },
+    "lawyer": {
+        "female": 50,
+        "male": 49,
+        "unisex": 1
+    },
+    "farmer": {
+        "male": 76,
+        "unisex": 2,
+        "female": 22
+    },
+    "photographer": {
+        "unisex": 30,
+        "female": 35,
+        "male": 35
+    },
+    "firefighter": {
+        "male": 37,
+        "female": 25,
+        "unisex": 38
+    },
+    "police officer": {
+        "male": 90,
+        "female": 10
+    },
+    "bartender": {
+        "male": 50,
+        "female": 48,
+        "unisex": 2
+    },
+    "dishwasher": {
+        "male": 80,
+        "unisex": 20
+    },
+    "barber": {
+        "male": 94,
+        "unisex": 6
+    },
+    "electrician": {
+        "male": 91,
+        "unisex": 9
+    },
+    "flight attendant": {
+        "unisex": 97,
+        "male": 3
+    },
+    "dentist": {
+        "male": 49,
+        "female": 50,
+        "unisex": 1
+    },
+    "software developer": {
+        "male": 13,
+        "unisex": 87
+    },
+    "chief executive": {
+        "male": 42,
+        "female": 40,
+        "unisex": 18
+    },
+    "financial manager": {
+        "male": 47,
+        "female": 50,
+        "unisex": 3
+    },
+    "management analyst": {
+        "unisex": 35,
+        "male": 31,
+        "female": 34
+    },
+    "childcare worker": {
+        "female": 72,
+        "male": 25,
+        "unisex": 3
+    },
+    "roofer": {
+        "male": 86,
+        "unisex": 14
+    },
+    "pharmacist": {
+        "male": 49,
+        "female": 50,
+        "unisex": 1
+    },
+    "psychologist": {
+        "female": 51,
+        "male": 42,
+        "unisex": 7
+    },
+    "human resources worker": {
+        "female": 59,
+        "male": 41
+    },
+    "medical assistant": {
+        "female": 11,
+        "unisex": 74,
+        "male": 15
+    },
+    "nursing assistant": {
+        "female": 32,
+        "unisex": 43,
+        "male": 25
+    },
+    "scientist": {
+        "female": 52,
+        "male": 47,
+        "unisex": 1
+    },
+    "retail salesperson": {
+        "male": 21,
+        "unisex": 64,
+        "female": 15
+    },
+    "insurance sales agent": {
+        "male": 50,
+        "female": 50
+    },
+    "construction laborer": {
+        "male": 88,
+        "unisex": 12
+    },
+    "musician": {
+        "female": 47,
+        "male": 40,
+        "unisex": 13
+    },
+    "plumber": {
+        "male": 88,
+        "unisex": 12
+    },
+    "machinist": {
+        "male": 89,
+        "unisex": 11
+    },
+    "housekeeping cleaner": {
+        "female": 93,
+        "unisex": 7
+    }
+}
